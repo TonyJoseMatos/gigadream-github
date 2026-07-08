@@ -1,0 +1,20 @@
+{
+  "gigahub": {
+    "title": "GIGADREAM // GITHUB PORTAL",
+    "subtitle": "Live Profile Transmission • Repo Orbit • No Masters",
+    "default_user": "TonyJoseMatos",
+    "duration_default": 12,
+    "repo_limit": 8
+  },
+  "modes": {
+    "transmission": {"intensity": 0.2, "speed": 0.34},
+    "glitch": {"intensity": 0.52, "speed": 0.16},
+    "static": {"intensity": 0.06, "speed": 0.05},
+    "portal": {"intensity": 0.4, "speed": 0.08}
+  },
+  "branding": {
+    "author": "Tony Jose Matos",
+    "handle": "@TonyJMatos",
+    "studio": "LABL Design • The Diamond Riot"
+  }
+}

@@ -1,0 +1,49 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gigadream-github"
+version = "0.1.0"
+description = "GIGADREAM // GITHUB PORTAL — Live GitHub profile transmission in terminal ASCII"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [
+    {name = "Tony Jose Matos", email = "tony@tonyjmatos.com"}
+]
+keywords = ["ascii-art", "terminal", "gigadream", "github", "cli", "beachpunk", "profile"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: End Users/Desktop",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Artistic Software",
+    "Topic :: Terminals",
+]
+requires-python = ">=3.8"
+dependencies = []
+
+[project.optional-dependencies]
+sound = ["simpleaudio>=1.0.4"]
+
+[project.scripts]
+gigahub = "gigahub.cli:main"
+gigadream-github = "gigahub.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/TonyJoseMatos/gigadream-github"
+Repository = "https://github.com/TonyJoseMatos/gigadream-github"
+Issues = "https://github.com/TonyJoseMatos/gigadream-github/issues"
+
+[tool.setuptools.packages.find]
+where = ["."]
+
+[tool.setuptools.package-data]
+gigahub = ["config/*.json"]
